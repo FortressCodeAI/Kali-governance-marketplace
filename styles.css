@@ -1,0 +1,186 @@
+:root {
+      --bg: #05060a;
+        --card: #0c0f18;
+          --accent: #4f46e5;
+            --text: #f9fafb;
+              --muted: #9ca3af;
+                --danger: #f97373;
+                  --border: #1f2933;
+                    --shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+                    }
+
+                    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+                    body {
+                      font-family: system-ui, sans-serif;
+                        background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+                          color: var(--text);
+                            padding: 32px 16px 48px;
+                              display: flex;
+                                justify-content: center;
+                                }
+
+                                .header {
+                                  max-width: 960px;
+                                    margin-bottom: 32px;
+                                    }
+
+                                    .badge {
+                                      display: inline-flex;
+                                        align-items: center;
+                                          gap: 8px;
+                                            padding: 4px 10px;
+                                              border-radius: 999px;
+                                                background: rgba(15, 23, 42, 0.9);
+                                                  border: 1px solid rgba(148, 163, 184, 0.35);
+                                                    font-size: 11px;
+                                                      color: var(--muted);
+                                                      }
+
+                                                      .badge span {
+                                                        width: 7px;
+                                                          height: 7px;
+                                                            border-radius: 999px;
+                                                              background: #22c55e;
+                                                              }
+
+                                                              h1 {
+                                                                font-size: 28px;
+                                                                  margin-top: 12px;
+                                                                    line-height: 1.2;
+                                                                    }
+
+                                                                    h1 strong { color: var(--accent); }
+
+                                                                    .sub {
+                                                                      color: var(--muted);
+                                                                        font-size: 14px;
+                                                                          max-width: 520px;
+                                                                            margin-top: 8px;
+                                                                            }
+
+                                                                            .grid {
+                                                                              display: grid;
+                                                                                grid-template-columns: 2fr 1.4fr;
+                                                                                  gap: 20px;
+                                                                                    max-width: 960px;
+                                                                                    }
+
+                                                                                    @media (max-width: 768px) {
+                                                                                      .grid { grid-template-columns: 1fr; }
+                                                                                      }
+
+                                                                                      .card, .side-card {
+                                                                                        background: var(--card);
+                                                                                          border-radius: 18px;
+                                                                                            border: 1px solid rgba(148, 163, 184, 0.25);
+                                                                                              box-shadow: var(--shadow);
+                                                                                                padding: 20px 18px;
+                                                                                                }
+
+                                                                                                .pill-row {
+                                                                                                  display: flex;
+                                                                                                    flex-wrap: wrap;
+                                                                                                      gap: 8px;
+                                                                                                        margin: 10px 0 14px;
+                                                                                                        }
+
+                                                                                                        .pill {
+                                                                                                          font-size: 11px;
+                                                                                                            padding: 4px 9px;
+                                                                                                              border-radius: 999px;
+                                                                                                                border: 1px solid rgba(148, 163, 184, 0.4);
+                                                                                                                  color: var(--muted);
+                                                                                                                  }
+
+                                                                                                                  ul {
+                                                                                                                    list-style: none;
+                                                                                                                      display: flex;
+                                                                                                                        flex-direction: column;
+                                                                                                                          gap: 6px;
+                                                                                                                            margin-top: 6px;
+                                                                                                                              font-size: 13px;
+                                                                                                                                color: var(--muted);
+                                                                                                                                }
+
+                                                                                                                                ul li::before {
+                                                                                                                                  content: "• ";
+                                                                                                                                    color: var(--accent);
+                                                                                                                                    }
+
+                                                                                                                                    .cta-row {
+                                                                                                                                      display: flex;
+                                                                                                                                        gap: 10px;
+                                                                                                                                          margin-top: 16px;
+                                                                                                                                          }
+
+                                                                                                                                          .btn {
+                                                                                                                                            border-radius: 999px;
+                                                                                                                                              padding: 8px 16px;
+                                                                                                                                                font-size: 13px;
+                                                                                                                                                  text-decoration: none;
+                                                                                                                                                    display: inline-flex;
+                                                                                                                                                      align-items: center;
+                                                                                                                                                      }
+
+                                                                                                                                                      .btn-primary {
+                                                                                                                                                        background: var(--accent);
+                                                                                                                                                          color: white;
+                                                                                                                                                          }
+
+                                                                                                                                                          .btn-ghost {
+                                                                                                                                                            background: rgba(15, 23, 42, 0.9);
+                                                                                                                                                              color: var(--muted);
+                                                                                                                                                                border: 1px solid rgba(148, 163, 184, 0.4);
+                                                                                                                                                                }
+
+                                                                                                                                                                .industry-links {
+                                                                                                                                                                  margin-top: 18px;
+                                                                                                                                                                    border-top: 1px dashed rgba(148, 163, 184, 0.35);
+                                                                                                                                                                      padding-top: 12px;
+                                                                                                                                                                        font-size: 13px;
+                                                                                                                                                                        }
+
+                                                                                                                                                                        .industry-links a {
+                                                                                                                                                                          color: var(--accent);
+                                                                                                                                                                            margin-right: 10px;
+                                                                                                                                                                              text-decoration: none;
+                                                                                                                                                                              }
+
+                                                                                                                                                                              .stat {
+                                                                                                                                                                                margin-top: 10px;
+                                                                                                                                                                                  padding: 8px 10px;
+                                                                                                                                                                                    border-radius: 10px;
+                                                                                                                                                                                      background: rgba(15, 23, 42, 0.9);
+                                                                                                                                                                                        border: 1px solid rgba(148, 163, 184, 0.35);
+                                                                                                                                                                                        }
+
+                                                                                                                                                                                        .lead-form {
+                                                                                                                                                                                          margin-top: 14px;
+                                                                                                                                                                                            display: flex;
+                                                                                                                                                                                              flex-direction: column;
+                                                                                                                                                                                                gap: 8px;
+                                                                                                                                                                                                }
+
+                                                                                                                                                                                                .lead-form input {
+                                                                                                                                                                                                  padding: 8px 10px;
+                                                                                                                                                                                                    border-radius: 999px;
+                                                                                                                                                                                                      border: 1px solid rgba(148, 163, 184, 0.5);
+                                                                                                                                                                                                        background: rgba(15, 23, 42, 0.9);
+                                                                                                                                                                                                          color: var(--text);
+                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                          .lead-form button {
+                                                                                                                                                                                                            border-radius: 999px;
+                                                                                                                                                                                                              padding: 7px 14px;
+                                                                                                                                                                                                                background: var(--accent);
+                                                                                                                                                                                                                  color: white;
+                                                                                                                                                                                                                    border: none;
+                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                    footer {
+                                                                                                                                                                                                                      margin-top: 26px;
+                                                                                                                                                                                                                        font-size: 11px;
+                                                                                                                                                                                                                          color: var(--muted);
+                                                                                                                                                                                                                            text-align: center;
+                                                                                                                                                                                                                            }
